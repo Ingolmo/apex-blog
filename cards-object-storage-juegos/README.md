@@ -3,6 +3,8 @@
 Laboratorio de APEX Unboxed para la serie «¿A qué jugamos?». Incluye el export
 incremental de APEX y los scripts para instalarlo sobre la aplicación de la serie.
 
+[Leer el artículo en APEX Unboxed](https://juanl.hashnode.dev/oracle-apex-cards-imagenes-oci-object-storage).
+
 ## Qué añade
 
 Mi colección (20), ficha con edición de título/edición y archivo (21), y entrega autenticada
