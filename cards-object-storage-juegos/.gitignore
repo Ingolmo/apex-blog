@@ -1,0 +1,4 @@
+local-config.sql
+*.pem
+*.key
+.env

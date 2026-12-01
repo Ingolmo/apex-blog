@@ -1,0 +1,7 @@
+-- Copy to local-config.sql, replace placeholders, and execute locally.
+-- Do not commit the local file. Web Credential setup is a separate step.
+insert into nl2ir_media_config(application_id,base_url,editor_username)
+values (<APPLICATION_ID>,
+'https://objectstorage.<REGION>.oraclecloud.com/n/<NAMESPACE>/b/<BUCKET>/o/',
+'<APEX_EDITOR_USERNAME>');
+commit;
