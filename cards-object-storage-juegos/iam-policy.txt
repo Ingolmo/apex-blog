@@ -1,0 +1,2 @@
+Allow group Default/apex-blog-media to read buckets in tenancy where target.bucket.name = 'apex-blog-game-covers'
+Allow group Default/apex-blog-media to manage objects in tenancy where all {target.bucket.name = 'apex-blog-game-covers', any {request.permission = 'OBJECT_INSPECT', request.permission = 'OBJECT_CREATE', request.permission = 'OBJECT_READ'}}
