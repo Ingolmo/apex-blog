@@ -26,6 +26,7 @@ La idea es mantener aquí el código fuente y materiales adicionales para facili
 | [Selección múltiple en Interactive Reports con APEX 26.1](https://juanl.hashnode.dev/seleccion-multiple-interactive-report-oracle-apex-26-1) | [seleccion-multiple-interactive-report](https://github.com/Ingolmo/apex-blog/tree/main/seleccion-multiple-interactive-report) | Selector de filas, propuesta de partida y validación servidor. Instalación completa o ampliación del ejercicio NL2IR. | ✅ |
 | [HTML DOM ID en APEX: el Static ID que ya no era el que buscaba](https://juanl.hashnode.dev/html-dom-id-static-id-oracle-apex-26-1) | [html-dom-id-mi-coleccion](https://github.com/Ingolmo/apex-blog/tree/main/html-dom-id-mi-coleccion) | Cabecera de Inicio: HTML DOM ID, CSS acotado y receta para transformar el Hero existente. | ✅ |
 | [Nuestra colección en tarjetas: imágenes en Object Storage desde Oracle APEX](https://juanl.hashnode.dev/oracle-apex-cards-imagenes-oci-object-storage) | [cards-object-storage-juegos](https://github.com/Ingolmo/apex-blog/tree/main/cards-object-storage-juegos) | Cards, formulario de edición, Web Credential OCI y entrega privada de imágenes. | ✅ |
+| Metric Card en Oracle APEX: qué mostrar y cómo darle estilo | [juegos-metric-card](https://github.com/Ingolmo/apex-blog/tree/main/juegos-metric-card) | Estadísticas e historial de partidas en la ficha de juego con Oracle APEX 26.1. | 🚧 |
 
 
 > Este índice se irá actualizando a medida que publique nuevos contenidos.  
