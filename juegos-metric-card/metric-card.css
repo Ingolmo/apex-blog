@@ -1,0 +1,33 @@
+#game_statistics .t-MetricCards--auto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+#game_statistics .t-MetricCards-item {
+    flex: 1 1 14rem;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding: 0;
+}
+
+#game_statistics .t-MetricCard {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+}
+
+#game_statistics .t-MetricCard-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#game_statistics .t-MetricCard-title,
+#game_statistics .t-MetricCard-metric {
+    white-space: normal;
+}
+
+#game_statistics .t-MetricCard-badge:has(.t-Badge-value:empty) {
+    display: none;
+}
